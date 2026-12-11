@@ -9,7 +9,7 @@ Previously co-founder and CPO of tapy, a hospitality tech startup that let resta
 ### Selected projects
 
 - **[tonisInsider](https://github.com/anton-schedel/tonisInsider)**: Bundesliga companion with a scraper on a 5-minute schedule, an Astro site on Cloudflare Workers and a SwiftUI iOS app
-- **[bargAIner](https://github.com/bargAInerTUMAI/bargAIner)**: real-time AI assistant for procurement negotiations, built at the TUM.ai hackathon in November 2025
+- **[bargAIner](https://github.com/bargAInerTUMAI/bargAIner)**: real-time AI assistant for procurement negotiations, built at the TUM.ai hackathon in December 2025
 - **[CDA reimbursement scraper](https://github.com/anton-schedel/CDA-Reimbursement-webscraper)**: turns Canadian drug reimbursement review PDFs into structured data with LLM extraction
 - **[Cost-benefit analysis for HPC](https://github.com/anton-schedel/cost-benefit-analysis-of-dynamic-ressource-allocation)**: bachelor thesis web app in SvelteKit
 - **GuidelineComp** (TUM SEBA Lab, private): retrieval pipeline for comparing medical guidelines
